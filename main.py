@@ -41,6 +41,11 @@ def deliver_scene(source: Path = ARTWORK_PATH, target: Path = OUTPUT_PATH) -> Pa
     return target
 
 
+def evidence_summary() -> str:
+    """Sum up the case in one line for the printed delivery report."""
+    return "one toppled pot, scattered soil, muddy paw prints, one proud cat"
+
+
 def copies_match(source: Path = ARTWORK_PATH, target: Path = OUTPUT_PATH) -> bool:
     """Confirm the delivered file and the original are the same bytes."""
     return digest_of(source.read_bytes()) == digest_of(target.read_bytes())
@@ -53,6 +58,7 @@ def main() -> None:
     blob = written.read_bytes()
     print(f"delivered {written} ({len(blob)} bytes, sha256 {digest_of(blob)[:16]}...)")
     print(f"identical to the bundled scene: {copies_match()}")
+    print(f"evidence on file: {evidence_summary()}")
 
 
 if __name__ == "__main__":
