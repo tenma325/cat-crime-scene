@@ -43,6 +43,16 @@ The program checks that the bundled artwork really is a PNG, writes
 short digest prefix and a confirmation that the delivered file is
 byte-identical to the bundled original.
 
+## How the composition reads
+
+The frame is arranged like a tiny stage. The fallen pot sits low and
+wide, the soil spreads out from it like a splash frozen mid-motion,
+and the paw prints make a dotted path the eye cannot help following.
+That path ends at the one upright, perfectly composed figure in the
+picture, so the viewer's gaze and the blame arrive at the cat at
+exactly the same moment. The square 1024x1024 format keeps all of
+that in a single glance, with nothing cropped and nothing wasted.
+
 ## A note on the suspect
 
 For the record, the cat has not been charged. The paw prints are
